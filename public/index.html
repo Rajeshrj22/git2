@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kadhal Koodu Gifts</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body data-page="home">
+    <header class="topbar">
+      <div class="container nav">
+        <div class="brand-wrap">
+          <div class="brand-badge">KK</div>
+          <div>
+            <h1>Kadhal Koodu Gifts</h1>
+          </div>
+        </div>
+
+        <nav class="nav-links">
+          <a href="/">Home</a>
+          <a href="#featured">Featured</a>
+          <a href="#shop">Shop</a>
+          <a href="#about">About</a>
+          <a id="adminLink" href="/admin.html" hidden>Admin</a>
+        </nav>
+
+        <div class="nav-actions">
+          <span id="welcomeText" class="welcome-text" hidden></span>
+          <a id="cartLink" class="btn light" href="#" hidden>Cart (<span id="cartCount">0</span>)</a>
+          <a id="loginLink" class="btn light" href="/login.html">Login</a>
+          <a id="registerLink" class="btn dark" href="/login.html#register">Register</a>
+          <button id="logoutBtn" class="btn outline" type="button" hidden>Logout</button>
+        </div>
+      </div>
+    </header>
+
+    <div id="flash" class="flash hidden"></div>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow">Thoughtful gifts, beautifully wrapped</p>
+            <h2>Celebrate every moment with meaningful surprise gifts.</h2>
+            <p>
+              Discover elegant gifting picks for birthdays, weddings, anniversaries, and heartfelt gestures.
+            </p>
+            <div class="cta-row">
+              <a class="btn dark" href="#shop">Shop Gifts</a>
+              <a class="btn outline" href="/login.html?role=admin">Admin Login</a>
+            </div>
+            <ul class="hero-stats">
+              <li><strong>500+</strong><span>Happy customers</span></li>
+              <li><strong>24/7</strong><span>Owner support</span></li>
+              <li><strong>100%</strong><span>Gift-ready</span></li>
+            </ul>
+          </div>
+
+          <div class="hero-card">
+            <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=900&q=80" alt="Gift box" />
+            <div class="hero-card-footer">
+              <span>Best seller</span>
+              <strong>Luxury Gift Box</strong>
+              <small>From ₹1,499</small>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="categories" id="featured">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Popular categories</p>
+            <h3>Find the perfect surprise</h3>
+          </div>
+          <div class="category-grid">
+            <div class="category-item">Romantic</div>
+            <div class="category-item">Personalized</div>
+            <div class="category-item">Birthday</div>
+            <div class="category-item">Wedding</div>
+            <div class="category-item">Kids</div>
+            <div class="category-item">Luxury</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="shop" id="shop">
+        <div class="container">
+          <div class="section-heading row-heading">
+            <div>
+              <p class="eyebrow">Our collection</p>
+              <h3>Beautiful gifts for every occasion</h3>
+            </div>
+            <a id="manageProductsBtn" class="btn dark" href="/admin.html" hidden>Manage products</a>
+          </div>
+
+          <div id="productGrid" class="product-grid"></div>
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <div class="container about-grid">
+          <div>
+            <p class="eyebrow">Why customers choose us</p>
+            <h3>Crafted gifts with personal care and quick delivery</h3>
+          </div>
+          <div class="about-points">
+            <div>
+              <strong>Curated selections</strong>
+              <p>Hand-picked gifting ideas for every mood and celebration.</p>
+            </div>
+            <div>
+              <strong>Fast response</strong>
+              <p>Orders notify the owner instantly for quick handling and support.</p>
+            </div>
+            <div>
+              <strong>Lovely packaging</strong>
+              <p>We make every gift feel premium and ready to surprise someone.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <aside id="cartDrawer" class="cart-drawer hidden">
+      <div class="cart-header">
+        <h3>Your cart</h3>
+        <button id="closeCartBtn" class="icon-btn" type="button">×</button>
+      </div>
+      <div id="cartItems" class="cart-items"></div>
+      <div class="cart-footer">
+        <div class="summary-row total-row">
+          <span>Total</span>
+          <strong id="cartTotal">₹0</strong>
+        </div>
+        <button id="checkoutBtn" class="btn dark full" type="button">Proceed to checkout</button>
+      </div>
+    </aside>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <h4>Kadhal Koodu Gifts</h4>
+          <p>Thoughtful gifting for your loved ones.</p>
+        </div>
+        <div>
+          <p>Owner contact: +91 98765 43210</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

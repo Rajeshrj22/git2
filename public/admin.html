@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kadhal Koodu Gifts | Admin</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body data-page="admin">
+    <header class="topbar">
+      <div class="container nav">
+        <div class="brand-wrap">
+          <div class="brand-badge">KK</div>
+          <h1>Kadhal Koodu Gifts Admin</h1>
+        </div>
+        <div class="nav-actions">
+          <a class="btn light" href="/">Storefront</a>
+          <button id="logoutBtn" class="btn outline" type="button">Logout</button>
+        </div>
+      </div>
+    </header>
+
+    <div id="flash" class="flash hidden"></div>
+
+    <main class="page-shell admin-shell">
+      <div class="container admin-grid">
+        <aside class="panel admin-side">
+          <h3>Sales overview</h3>
+          <div class="stat-box">
+            <span>Total sales</span>
+            <strong id="totalSales">₹0</strong>
+          </div>
+          <div class="stat-box">
+            <span>Orders</span>
+            <strong id="totalOrders">0</strong>
+          </div>
+          <div class="stat-box">
+            <span>Low stock</span>
+            <strong id="lowStockCount">0</strong>
+          </div>
+
+          <h4>Add new gift</h4>
+          <form id="productForm" class="admin-form">
+            <label>
+              Gift name
+              <input type="text" id="productName" placeholder="Example: Premium Gift Set" required />
+            </label>
+            <label>
+              Description
+              <textarea id="productDescription" rows="3" placeholder="Describe the gift" required></textarea>
+            </label>
+            <div class="two-col">
+              <label>
+                Price (₹)
+                <input type="number" id="productPrice" min="1" required />
+              </label>
+              <label>
+                Stock
+                <input type="number" id="productStock" min="0" value="10" required />
+              </label>
+            </div>
+            <label>
+              Category
+              <input type="text" id="productCategory" placeholder="Wedding, Romantic, Luxury" required />
+            </label>
+            <label>
+              Image URL
+              <input type="url" id="productImage" placeholder="https://..." />
+            </label>
+            <button class="btn dark full" type="submit">Add product</button>
+          </form>
+        </aside>
+
+        <section class="panel admin-main">
+          <div class="admin-section">
+            <h3>Recent notifications</h3>
+            <ul id="notificationList" class="notification-list"></ul>
+          </div>
+
+          <div class="admin-section">
+            <h3>Current catalog</h3>
+            <div id="adminProductList" class="catalog-list"></div>
+          </div>
+
+          <div class="admin-section">
+            <h3>Recent orders</h3>
+            <ul id="orderList" class="order-list"></ul>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
